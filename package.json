@@ -1,0 +1,43 @@
+{
+  "name": "vinkura-memory",
+  "version": "0.2.0",
+  "description": "Multi-tenant, production-safe memory layer for AI applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "db/schema.sql"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "ai",
+    "memory",
+    "multi-tenant",
+    "vector",
+    "postgres",
+    "pgvector",
+    "knowledge-base"
+  ],
+  "author": "Akshat Shukla (@binarybardakshat) / VinkuraAI",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.45.1",
+    "pg": "^8.16.3",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.6",
+    "@types/pg": "^8.16.0",
+    "drizzle-kit": "^0.31.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
+}
